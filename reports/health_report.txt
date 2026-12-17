@@ -1,0 +1,20 @@
+==== LINUX SERVER HEALTH REPORT =====
+Hostname:SHIVAKRISHNA
+Date:Thu Dec 17 22:45:06 UTC 2026
+CPU cores: 12
+Uptime:up 47 minutes
+ 
+ ==== MEMORY USAGE ==== 
+               total        used        free      shared  buff/cache   available
+Mem:           3.5Gi       471Mi       2.8Gi       4.2Mi       306Mi       3.0Gi
+Swap:          1.0Gi          0B       1.0Gi
+ 
+ ==== TOP PROCESSES ====
+    PID COMMAND         %CPU %MEM
+  12717 ps               400  0.1
+  12718 head             200  0.2
+  12707 health_check.sh  9.0  0.1
+      1 systemd          0.3  0.3
+  12607 wsl-pro-service  0.1  0.4
+ 
+ ==== REPORT COMPLETED ==== 
